@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tossie.framer.website/sitemap.xml
